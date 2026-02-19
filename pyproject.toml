@@ -1,0 +1,30 @@
+[project]
+name = "hvac-monitoring-backend"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "ffelipealves123",email = "felipe.alves0850@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13,<4.0"
+dependencies = [
+    "pydantic (>=2.11.9,<3.0.0)",
+    "validate-docbr (>=1.11.1,<2.0.0)",
+    "dependency-injector (>=4.48.2,<5.0.0)",
+    "sqlalchemy[asyncio] (>=2.0.43,<3.0.0)",
+    "python-decouple (>=3.8,<4.0)",
+    "fastapi[standard] (>=0.118.0,<0.119.0)",
+    "pytest (>=8.4.2,<9.0.0)",
+    "pytest-cov (>=7.0.0,<8.0.0)",
+    "fastapi-users[sqlalchemy] (>=14.0.1,<15.0.0)",
+    "asyncpg (>=0.30.0,<0.31.0)",
+    "fastapi-pagination (>=0.14.3,<0.15.0)"
+]
+
+
+[tool.poetry]
+packages = [{include = "hvac_monitoring_backend", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
