@@ -1,12 +1,12 @@
 from typing import List
 from hvac_monitoring_backend.application.dto.errors import ErrorDetailDTO, ErrorResponseDTO
-from hvac_monitoring_backend.application.interfaces.air_conditioner.create_air_conditioner import CreateAirConditionerInputDTO, CreateAirConditionerOutputDTO
+from hvac_monitoring_backend.application.interfaces.air_conditioner.create_air_conditioner import CreateAirConditionerInputDTO, CreateAirConditionerOutputDTO, ICreateAirConditioner
 from hvac_monitoring_backend.application.repositories.air_conditioner import AirConditionerRepository
 from hvac_monitoring_backend.domain.entities.air_conditioner import AirConditioner
 
 
 
-class CreateAirConditioner:
+class CreateAirConditioner(ICreateAirConditioner):
     def __init__(self, air_conditioner_repository: AirConditionerRepository):
         self.air_conditioner_repository = air_conditioner_repository
     

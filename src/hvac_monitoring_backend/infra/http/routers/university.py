@@ -10,7 +10,7 @@ from hvac_monitoring_backend.users import require_role
 
 router = APIRouter(
     prefix="/universities",
-    tags=["universities"],
+    tags=["Universities"],
 )
 
 @router.post("/")

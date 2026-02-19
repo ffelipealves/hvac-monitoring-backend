@@ -7,7 +7,7 @@ from hvac_monitoring_backend.di import DependencyContainer
 from hvac_monitoring_backend.domain.exceptions.base import DomainException
 from hvac_monitoring_backend.infra.databases.sqlalchemy.connection import init_database
 from hvac_monitoring_backend.infra.http.exception_handlers import domain_exception_handler, generic_exception_handler, pydantic_validation_error_handler
-from hvac_monitoring_backend.infra.http.routers import air_conditioner, university
+from hvac_monitoring_backend.infra.http.routers import air_conditioner, room, university
 
 # from hvac_monitoring_backend.infra.databases.sqlalchemy.models.user import UserModel
 # from hvac_monitoring_backend.infra.http.exception_handlers import domain_exception_handler, generic_exception_handler, pydantic_validation_error_handler
@@ -46,7 +46,7 @@ def create_app() -> FastAPI:
 
     app.container = container
     app.include_router(university.router)
-    # app.include_router(test.router)
+    app.include_router(room.router)
     app.include_router(air_conditioner.router)
     # app.include_router(standard.router)
     # app.include_router(threshold.router)

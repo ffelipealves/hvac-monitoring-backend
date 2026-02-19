@@ -9,6 +9,7 @@ from sqlalchemy.orm import scoped_session
 from hvac_monitoring_backend.infra.databases.sqlalchemy.models.base import Base
 from hvac_monitoring_backend.infra.databases.sqlalchemy.models.user import UserModel
 from hvac_monitoring_backend.infra.databases.sqlalchemy.models.role import RoleModel
+from hvac_monitoring_backend.infra.databases.sqlalchemy.models.room import RoomModel
 from hvac_monitoring_backend.infra.databases.sqlalchemy.models.university import UniversityModel
 from hvac_monitoring_backend.infra.databases.sqlalchemy.models.air_conditioner import AirConditionerModel
 from hvac_monitoring_backend.infra.databases.sqlalchemy.models.tenant_base import TenantBase
