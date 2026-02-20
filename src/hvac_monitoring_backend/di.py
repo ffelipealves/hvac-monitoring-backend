@@ -1,6 +1,7 @@
 from dependency_injector import containers, providers
 from hvac_monitoring_backend.application.usecases.air_conditioner.create_air_conditioner import CreateAirConditioner
 from hvac_monitoring_backend.application.usecases.room.create_room import CreateRoom
+from hvac_monitoring_backend.application.usecases.room.find_air_conditioners_by_room import FindAirConditionersByRoom
 from hvac_monitoring_backend.application.usecases.university.create_university import CreateUniversity
 from hvac_monitoring_backend.infra.databases.sqlalchemy.connection import Session
 from hvac_monitoring_backend.infra.databases.sqlalchemy.repositories.air_conditioner import AirConditionerDatabaseRepository
@@ -50,3 +51,4 @@ class DependencyContainer(containers.DeclarativeContainer):
 
     # Room
     create_room = providers.Factory(CreateRoom, room_repository=room_repository_factory)
+    find_air_conditioners_by_room = providers.Factory(FindAirConditionersByRoom, room_repository=room_repository_factory)
