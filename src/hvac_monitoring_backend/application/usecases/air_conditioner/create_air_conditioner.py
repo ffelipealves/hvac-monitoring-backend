@@ -21,6 +21,7 @@ class CreateAirConditioner(ICreateAirConditioner):
             id=None,
             name=request.name,
             university_id=request.university_id,
+            room_id=request.room_id
         )
 
         saved = await self.air_conditioner_repository.create(air_conditioner)
@@ -28,4 +29,5 @@ class CreateAirConditioner(ICreateAirConditioner):
         return CreateAirConditionerOutputDTO(
             id=saved.id,
             name=saved.name,
-            university_id=saved.university_id)
+            university_id=saved.university_id,
+            room_id=saved.room_id)

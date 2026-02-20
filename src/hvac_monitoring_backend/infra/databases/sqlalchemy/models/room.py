@@ -9,3 +9,8 @@ class RoomModel(Base, TenantBase):
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True)
     name: Mapped[str] = mapped_column(String)
+    air_conditioners = relationship(
+        "AirConditionerModel",
+        back_populates="room",
+        cascade="all, delete-orphan",
+    )

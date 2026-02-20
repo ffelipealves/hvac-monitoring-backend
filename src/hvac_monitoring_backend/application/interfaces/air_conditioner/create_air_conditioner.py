@@ -6,12 +6,14 @@ from hvac_monitoring_backend.application.usecases.usecase import UseCase
 class CreateAirConditionerInputDTO:
     name: str
     university_id: int
+    room_id: int
 
 @dataclass
 class CreateAirConditionerOutputDTO:
     id: int
     name: str
     university_id: int
+    room_id: int
 
 class ICreateAirConditioner(UseCase[CreateAirConditionerInputDTO, CreateAirConditionerOutputDTO]):
     @abstractmethod

@@ -8,7 +8,8 @@ class AirConditionerAdapter:
         return AirConditionerModel(
             id=entity.id,
             name=entity.name,
-            university_id=entity.university_id
+            university_id=entity.university_id,
+            room_id=entity.room_id
         )
 
     @staticmethod
@@ -16,5 +17,6 @@ class AirConditionerAdapter:
         return AirConditioner(
             id=model.id,
             name=model.name,
-            university_id=model.university_id
+            university_id=model.university_id,
+            room_id=model.room_id
         )

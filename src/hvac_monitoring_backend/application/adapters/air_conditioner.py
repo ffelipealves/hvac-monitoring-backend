@@ -8,4 +8,5 @@ class AirConditionerPresenter:
             "id": air_conditioner.id,
             "name": air_conditioner.name,
             "university_id": air_conditioner.university_id,
+            "room_id": air_conditioner.room_id
         }

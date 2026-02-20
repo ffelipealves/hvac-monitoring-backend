@@ -26,7 +26,8 @@ async def create(
 
     create_air_conditioner_input_dto = CreateAirConditionerInputDTO(
         name=input.name,
-        university_id=university_id
+        university_id=university_id,
+        room_id=input.room_id
     )
 
     result = await usecase.execute(create_air_conditioner_input_dto)
